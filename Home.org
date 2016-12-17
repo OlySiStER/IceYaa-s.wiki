@@ -9,7 +9,7 @@ MEMBER
 6) Savinee Jitjarak 5730213094 (SE)
 
 
-ASP.NET MVC Mini Project : 
+*** ลิ้งค์เว็บไซต์
      - [[http://iceyaa.azurewebsites.net/][สำหรับลูกค้า]] 
      - สำหรับพนักงาน
           - [[http://iceyaa.azurewebsites.net/MenusAdmin][รายการอาหาร]]
