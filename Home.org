@@ -7,3 +7,13 @@ MEMBER
 4) Jakkrit Seehasut 5730211031
 5) Witaya Khuanwilai 5730211042
 6) Savinee Jitjarak 5730213094 (SE)
+
+
+ASP.NET MVC Mini Project : 
+     - [[http://iceyaa.azurewebsites.net/][สำหรับลูกค้า]] 
+     - สำหรับพนักงาน
+          - [[http://iceyaa.azurewebsites.net/MenusAdmin][รายการอาหาร]]
+          - [[http://iceyaa.azurewebsites.net/TableBooksAdmin][รายการโต๊ะ]]
+View Source Code in Github : 
+Download Source code : 
+Presentation online : 
