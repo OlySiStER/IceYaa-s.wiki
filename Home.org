@@ -14,6 +14,5 @@
      - สำหรับพนักงาน
           - [[http://iceyaa.azurewebsites.net/MenusAdmin][รายการอาหาร]]
           - [[http://iceyaa.azurewebsites.net/TableBooksAdmin][รายการโต๊ะ]]
-View Source Code in Github : 
-Download Source code : 
+[[https://github.com/OlySiStER/IceYaa-s][Source Code in Github]]
 [[https://prezi.com/ig1arse7bex9/present/?auth_key=gnvttrv&follow=weuc7zoybuet][Presentation online]]
